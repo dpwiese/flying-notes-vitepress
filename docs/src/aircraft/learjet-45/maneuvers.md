@@ -364,24 +364,23 @@ Treat all landings as max braking landing?
 * ***Memorize: VAPP (Approach Climb Speed) is single engine, flaps 8 go-around speed that we set in V2 bug.***
 * Procedurally single engine go-around is same as two-engine go around
 * ==TOGA, power, pitch==
-  * ==GA button==
-  * ==T/O thrust==
-  * ==Pitch to 9&#176; _minimum_==
+  * Press GA button
+  * T/O thrust
+  * Pitch to 9&#176; _minimum_
     * FD is single engine go-around at max gross weight
-* ==Call "go around"==
-* ==Call "flaps 8&#176;"==
-* Wait for PM to call "positive rate"
-  * ==Call "gear up"==
-* ==Call for speed mode==
-  * "speed mode, bug V2"
-  * Which is set to contain VAPP (approach climb speed)
-* ==Call for source and mode as necessary==
+* ==PF calls "go around, flaps 8&#176;"==
+* ==PM calls "positive rate"==
+  * ==PF calls "gear up"==
+* ==PF calls "speed mode, bug V2"==
+  * Recall, V2 bug indicates VAPP (approach climb speed)
+* ==PF calls for source and mode as necessary==
   * See [Calling for Source and Mode](#calling-for-source-and-mode)
-* ==Obstacle clearance altitude, accelerate to V2 + 20==
-  * ==Call "flaps up"==
-* Call for autopilot on
+* ==PM calls "flap safety speed"==
+  * i.e. VAPP + 20 (at 1500'AGL / obstacle clearance altitude)
+  * ==PF calls "flaps up"==
+* PF calls for autopilot on
 * Reduce thrust as needed to level off according to missed approach procedure / instructions
-* ==***Call for go-around checklist***==
+* ==***PF calls for go-around checklist***==
 
 ![Learjet 45 single engine go-around.](/img/learjet-45/ropat/ropat-fig-19-single-engine-go-around.webp){width=800}
 
@@ -392,6 +391,7 @@ Treat all landings as max braking landing?
   * That way we switch to white needles and use nav mode to fly the white needles
 * If flying a coupled approach with missed instructions to fly runway heading, need to call "heading mode"
   * That way lateral guidance is provided by heading bug, which should be set runway heading
+  * Asking for alternate missed approach instructions with runway heading is a good idea
 
 ## Landing
 
@@ -415,6 +415,20 @@ Treat all landings as max braking landing?
   * See page 35 ... ?
 * Wait 30 seconds before APU master off
   * When R STBY fuel pump turns off that indicates 30 seconds
+
+## Abnormal Procedures
+
+### DU1 Fail
+
+* In normal operations
+  * DU1 - PFD
+  * DU2 - EICAS
+  * DU3 - MFD
+  * DU4 - PFD
+* If DU1 fails, checklist uses reversion knob to set DU2 to PFD
+* EICAS goes to DU3 in place of the MFD, and the moving map is gone
+* On co-pilot side, press the HSI to toggle it through the three views to the map view
+  * See Pilot Training Guide page 17-51
 
 ## Emergency Procedures
 

@@ -164,7 +164,7 @@ All of these are in the Pilot Training Guide starting on 20-16
 
 ### Gear
 
-* 10 indications, go top to bottom
+* 11 indications, go top to bottom
   * 2 master WARN
   * 1 `GEAR` CAS
   * 1 `GEAR` CWP
@@ -383,7 +383,7 @@ AFM 2-18
     * REV
     * APR armed
     * REV
-  * Buttons illuminated on hydraulic panel (2)
+  * Buttons illuminated on GEAR/HYD (2)
     * NOSE STEER ON
     * AUX HYD ON
   * CAS Messages (1)
